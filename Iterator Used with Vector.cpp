@@ -1,6 +1,5 @@
 #include <vector>
 #include <iostream>
-#include <print>
 
 using  std::vector;
 using std::cout;
