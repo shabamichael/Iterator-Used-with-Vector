@@ -63,7 +63,8 @@ int main() {
 	reverse_container.push_back('C');
 	reverse_container.push_back('E');
 	reverse_container.push_back('F');
-
+	
+	cout << "Forward:\n";
 	vector<char>::iterator it;
 	for (it = reverse_container.begin();
 		it != reverse_container.end();
