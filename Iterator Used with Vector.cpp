@@ -1,5 +1,6 @@
 #include <vector>
 #include <iostream>
+#include <print>
 
 using  std::vector;
 using std::cout;
@@ -51,8 +52,30 @@ int main() {
 	for (char_it = char_container.begin(); char_it != char_container.end(); char_it++)
 			cout << *char_it << " " ;
 	cout << endl;
+	cout << "============================================" << endl;
 
+	//Reverse Iterator
+	cout << "\nReverse Iterator Example\n\n";
+	vector<char>reverse_container;
 	
+	reverse_container.push_back('A');
+	reverse_container.push_back('B');
+	reverse_container.push_back('C');
+	reverse_container.push_back('E');
+	reverse_container.push_back('F');
+
+	vector<char>::iterator it;
+	for (it = reverse_container.begin();
+		it != reverse_container.end();
+		it++)
+		cout << *it << " ";
+
+	cout << "\nReverse:\n";
+	vector<char>::reverse_iterator rp;
+	for (rp = reverse_container.rbegin(); rp != reverse_container.rend(); rp++)\
+		cout << *rp << " ";
+	cout << endl;
+		
 
 
 	return 0;
