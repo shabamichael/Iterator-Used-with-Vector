@@ -14,6 +14,7 @@ int main() {
 	for (int i = 1; i <= 4; i++)
 		container.push_back(i);
 	cout << "Here is what is int the container:\n";
+	cout << "----------------------------------" << endl;
 
 	//vector iterator called p that we will use to loop through the vector
 	vector<int>::iterator p;
@@ -29,10 +30,30 @@ int main() {
 	for (p = container.begin(); p != container.end(); p++) {
 		*p = 0;
 	}
+	cout << endl;
 	cout << "Container now contains: \n";
 	for (p = container.begin(); p != container.end(); p++)
 		cout << *p << " ";
+	cout  << endl;
+	
+	cout << "============================================" << endl;
+
+	//desmostrate bidirectional and random access iterators.
+	cout << "\nBiderectional and Random Access Iterator Use" << endl;
+	vector<char>char_container;
+	char_container.push_back('A');
+	char_container.push_back('B');
+	char_container.push_back('C');
+	char_container.push_back('D');
+	char_container.push_back('E');
+
+	vector<char>::iterator char_it;
+	for (char_it = char_container.begin(); char_it != char_container.end(); char_it++)
+			cout << *char_it << " " ;
 	cout << endl;
+
+	
+
 
 	return 0;
 }
